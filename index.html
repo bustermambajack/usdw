@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07162b">
+  <meta name="description" content="USDw is developing a cross-chain collateral and wrapping framework designed to secure supported assets on native networks and issue a USD-denominated token on supported destination chains.">
+  <title>USDw — Cross-Chain Collateral Framework</title>
+  <link rel="icon" type="image/png" href="/assets/usdw-logo.png">
+  <style>
+    :root{--bg:#061326;--bg2:#091b33;--panel:#0d2340;--line:rgba(172,202,238,.16);--text:#f4f8ff;--muted:#a9bad0;--blue:#3c8cff;--cyan:#59d7ef;--green:#68d7b2;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,rgba(33,105,197,.22),transparent 42%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.top{position:sticky;top:0;z-index:10;background:rgba(6,19,38,.84);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.02em}.brand img{width:42px;height:42px;border-radius:50%}.brand span{font-size:21px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.18em;font-weight:650;margin-top:-4px}.links{display:flex;align-items:center;gap:26px;color:#c5d3e5;font-size:13px}.links a:hover{color:white}.nav-cta,.btn{display:inline-flex;justify-content:center;align-items:center;border:1px solid var(--line);border-radius:8px;padding:11px 16px;font-size:13px;font-weight:700;transition:.2s}.nav-cta,.btn.primary{background:linear-gradient(110deg,#2374df,#278fbf);border-color:transparent;color:white;box-shadow:0 8px 28px rgba(29,112,215,.2)}.btn:hover,.nav-cta:hover{transform:translateY(-1px);filter:brightness(1.08)}.hero{padding:98px 0 76px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:54px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#8fc5ff;font-size:11px;text-transform:uppercase;letter-spacing:.18em;font-weight:750}.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}h1{font-size:clamp(42px,6vw,70px);line-height:1.02;letter-spacing:-.055em;margin:22px 0 22px;max-width:730px}.grad{background:linear-gradient(100deg,#fff 15%,#a9d3ff 56%,#62d8ed);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:18px;line-height:1.7;color:#bdcbe0;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 20px}.fine{font-size:12px;color:#879bb4}.hero-art{position:relative;display:flex;justify-content:center;align-items:center;min-height:370px}.hero-art:before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(43,130,255,.22),rgba(42,118,214,.05) 54%,transparent 72%);filter:blur(8px)}.hero-art img{position:relative;width:min(100%,330px);height:auto;border-radius:24px;filter:drop-shadow(0 25px 70px rgba(0,100,255,.2))}.statusbar{border:1px solid rgba(114,180,241,.23);background:linear-gradient(100deg,rgba(20,54,91,.8),rgba(12,35,64,.72));border-radius:12px;padding:16px 19px;display:flex;gap:14px;align-items:flex-start;margin-top:26px}.statusbar strong{display:block;font-size:12px;color:#dcecff}.statusbar p{margin:3px 0 0;color:#9fb2ca;font-size:12px}.section{padding:78px 0;border-top:1px solid var(--line)}.section-head{max-width:720px;margin-bottom:34px}.kicker{font-size:11px;color:#75baff;text-transform:uppercase;letter-spacing:.18em;font-weight:750}.section h2{font-size:clamp(29px,4vw,43px);line-height:1.12;letter-spacing:-.04em;margin:12px 0}.section-head p{color:var(--muted);font-size:15px;margin:0}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:linear-gradient(145deg,rgba(18,45,78,.9),rgba(10,29,52,.9));border:1px solid var(--line);border-radius:13px;padding:22px;min-height:184px}.num{font-size:11px;letter-spacing:.16em;color:#79b8ff;font-weight:800}.card h3{margin:11px 0 7px;font-size:17px}.card p{margin:0;color:#a9bad0;font-size:13px}.icon{width:34px;height:34px;border:1px solid rgba(95,170,255,.25);border-radius:9px;display:grid;place-items:center;color:#81c5ff;font-size:17px;margin-top:10px}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.model{min-height:230px}.model .tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#7fc7ed;font-weight:800}.model h3{font-size:21px;margin:13px 0}.model p{color:#b2c1d4;font-size:14px}.callout{border-left:2px solid var(--cyan);padding:13px 17px;background:rgba(22,71,111,.18);color:#c7d9ed;font-size:13px;margin-top:18px}.compat{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}.list{display:grid;gap:12px}.list-item{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.check{color:var(--green);font-weight:900}.list-item strong{display:block;font-size:14px}.list-item span:last-child{display:block;color:#9fb2ca;font-size:12px;margin-top:2px}.darkpanel{background:linear-gradient(135deg,#0c2340,#09182c);border:1px solid rgba(112,179,245,.2);border-radius:16px;padding:28px}.darkpanel h3{margin:0 0 12px;font-size:20px}.darkpanel p{font-size:13px;color:#aebfd3}.statusgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:20px}.status{padding:13px;border-radius:9px;background:rgba(255,255,255,.035);border:1px solid var(--line)}.status small{display:block;color:#8fa4bd;font-size:10px;text-transform:uppercase;letter-spacing:.12em}.status b{font-size:13px}.contract{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;overflow-wrap:anywhere;color:#a9d4ff;background:rgba(0,0,0,.2);padding:12px;border-radius:8px;margin:12px 0}.whitepaper{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px;border:1px solid rgba(109,176,242,.22);border-radius:14px;background:linear-gradient(110deg,rgba(20,66,109,.65),rgba(10,29,52,.85))}.whitepaper h3{margin:0 0 5px;font-size:20px}.whitepaper p{margin:0;color:#aebfd3;font-size:13px}.footer{padding:34px 0 48px;border-top:1px solid var(--line);color:#879bb4;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:24px;align-items:center}.footer-brand{display:flex;gap:10px;align-items:center}.footer-brand img{width:30px;height:30px;border-radius:50%}.disclaimer{font-size:11px;color:#8296af;max-width:850px;margin-top:18px}.muted{color:var(--muted)}@media(max-width:850px){.hero-grid,.compat{grid-template-columns:1fr}.hero-art{min-height:270px}.hero-art img{width:245px}.steps{grid-template-columns:repeat(2,1fr)}.links{display:none}}@media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:66px}.nav-cta{padding:9px 12px}.hero{padding:66px 0 54px}.steps,.two,.statusgrid{grid-template-columns:1fr}.whitepaper,.footer-inner{align-items:flex-start;flex-direction:column}.section{padding:58px 0}.lead{font-size:16px}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap nav">
+    <a class="brand" href="#top"><img src="/assets/usdw-logo.png" alt="USDw mark"><div><span>USDw</span><small>CROSS-CHAIN FRAMEWORK</small></div></a>
+    <nav class="links" aria-label="Main navigation"><a href="#architecture">Architecture</a><a href="#collateral">Collateral</a><a href="#security">Security</a><a href="#status">Status</a><a href="#whitepaper">Whitepaper</a></nav>
+    <a class="nav-cta" href="/docs/USDw_Cross_Chain_Whitepaper_Draft_0.1.pdf">Read whitepaper ↗</a>
+  </div></header>
+  <main id="top">
+    <section class="hero"><div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Cross-chain collateral framework</div>
+        <h1><span class="grad">Keep assets native.</span><br>Make access portable.</h1>
+        <p class="lead">USDw is developing a framework to secure supported assets on their original blockchain networks, verify those locks, and issue a USD-denominated token on supported destination chains.</p>
+        <div class="actions"><a class="btn primary" href="/docs/USDw_Cross_Chain_Whitepaper_Draft_0.1.pdf">Explore the whitepaper ↗</a><a class="btn" href="#architecture">How it works ↓</a></div>
+        <div class="fine">A proposed architecture for cross-chain collateral, verification and controlled issuance.</div>
+        <div class="statusbar"><span class="dot"></span><div><strong>Development status: architecture proposed, infrastructure not yet operational.</strong><p>The current Ethereum token is a fixed-supply ERC-20. It does not yet implement source-chain locking, bridge verification, collateral management, minting or redemption.</p></div></div>
+      </div>
+      <div class="hero-art"><img src="/assets/usdw-logo.png" alt="USDw logo"></div>
+    </div></section>
+
+    <section class="section" id="architecture"><div class="wrap">
+      <div class="section-head"><div class="kicker">01 / Architecture</div><h2>Lock. Verify. Issue. Redeem.</h2><p>The proposed flow separates source-chain custody, independent verification and destination-chain token issuance. A relayer may carry messages, but it should not decide that collateral exists or mint USDw on its own.</p></div>
+      <div class="steps">
+        <article class="card"><div class="num">STEP 01</div><div class="icon">⌑</div><h3>Lock on the source chain</h3><p>The user secures an eligible asset in an approved script, escrow or vault on its native network.</p></article>
+        <article class="card"><div class="num">STEP 02</div><div class="icon">◇</div><h3>Verify the deposit</h3><p>Independent observers check chain, asset, amount, destination, finality and unique deposit identity.</p></article>
+        <article class="card"><div class="num">STEP 03</div><div class="icon">＋</div><h3>Authorize issuance</h3><p>A destination gateway validates the attestation and risk limits before authorizing USDw issuance.</p></article>
+        <article class="card"><div class="num">STEP 04</div><div class="icon">↺</div><h3>Retire before release</h3><p>For redemption, USDw is burned or retired and verified before the source-chain collateral is released.</p></article>
+      </div>
+    </div></section>
+
+    <section class="section" id="collateral"><div class="wrap">
+      <div class="section-head"><div class="kicker">02 / Collateral policy</div><h2>Different assets require different rules.</h2><p>“Lock and issue” describes a mechanism, not an entitlement. The amount of USDw issued must follow the economic quality and realizable value of the collateral.</p></div>
+      <div class="two">
+        <article class="card model"><div class="tag">Model A / Stable-value collateral</div><h3>Dollar-referenced assets</h3><p>An approved dollar-referenced asset may support issuance up to its eligible net dollar value, potentially 1:1 after fees, haircuts and required reserves. Issuer, freeze, depeg, custody and redemption risks still apply.</p><div class="callout">Illustrative rule: 100 units of eligible stablecoin collateral may support up to 100 USDw, subject to published policy.</div></article>
+        <article class="card model"><div class="tag">Model B / Volatile crypto collateral</div><h3>Risk-adjusted issuance</h3><p>BTC, BSV and other volatile assets cannot be treated as one-dollar units. Issuance must be below risk-adjusted collateral value and supported by price feeds, over-collateralization, debt ceilings and liquidation procedures.</p><div class="callout">Illustrative example: $150 of collateral at a 150% minimum ratio could support at most $100 of USDw debt. Actual parameters remain to be designed.</div></article>
+      </div>
+      <p class="fine" style="margin-top:18px">A 1:1 wrapped representation of a volatile asset is a different product from a USD-denominated token and should be designed and named separately.</p>
+    </div></section>
+
+    <section class="section" id="utxo"><div class="wrap compat">
+      <div><div class="kicker">03 / Native-chain compatibility</div><h2>Designed for different chain architectures.</h2><p class="muted">UTXO networks do not operate like EVM account chains. Source-chain locks must use rules and primitives that the relevant network actually supports.</p></div>
+      <div class="list">
+        <div class="list-item"><span class="check">✓</span><div><strong>Threshold multisignature vaults</strong><span>Independent key holders jointly authorize permitted spends under a defined threshold.</span></div></div>
+        <div class="list-item"><span class="check">✓</span><div><strong>Script and time-locked recovery paths</strong><span>Where supported, source-chain conditions can define normal spending and delayed depositor recovery.</span></div></div>
+        <div class="list-item"><span class="check">✓</span><div><strong>Chain-specific adapters</strong><span>Each network requires its own asset, script, outpoint, finality, reorganization and recovery specification.</span></div></div>
+        <div class="list-item"><span class="check">✓</span><div><strong>Explicit support decisions</strong><span>No universal UTXO support is assumed. Each chain must pass separate design, testing and review.</span></div></div>
+      </div>
+    </div></section>
+
+    <section class="section" id="security"><div class="wrap">
+      <div class="section-head"><div class="kicker">04 / Security and controls</div><h2>Security is the product.</h2><p>Cross-chain issuance creates dependencies across source chains, verifiers, destination contracts, operators and collateral markets. The framework is designed around explicit controls and visible trust assumptions.</p></div>
+      <div class="two">
+        <div class="darkpanel"><h3>Issuance controls</h3><div class="list">
+          <div class="list-item"><span class="check">✓</span><div><strong>No mint without evidence</strong><span>Source-chain finality and deposit validation precede issuance.</span></div></div>
+          <div class="list-item"><span class="check">✓</span><div><strong>One deposit, one issuance</strong><span>Unique deposit identifiers and replay protection prevent duplicate claims.</span></div></div>
+          <div class="list-item"><span class="check">✓</span><div><strong>Burn before release</strong><span>Collateral release follows verified retirement of the corresponding USDw.</span></div></div>
+        </div></div>
+        <div class="darkpanel"><h3>Operational safeguards</h3><div class="list">
+          <div class="list-item"><span class="check">✓</span><div><strong>Threshold authorization</strong><span>No single operator should authorize a mint or release.</span></div></div>
+          <div class="list-item"><span class="check">✓</span><div><strong>Limits and monitoring</strong><span>Asset, chain, account and global caps; continuous reconciliation and alerting.</span></div></div>
+          <div class="list-item"><span class="check">✓</span><div><strong>Reviews and recovery</strong><span>Independent security review, key management, pause policy and incident procedures before production.</span></div></div>
+        </div></div>
+      </div>
+    </div></section>
+
+    <section class="section" id="status"><div class="wrap">
+      <div class="section-head"><div class="kicker">05 / Current status</div><h2>What exists today — and what remains to be built.</h2><p>The deployed token must not be confused with the proposed cross-chain issuance system described in the whitepaper.</p></div>
+      <div class="darkpanel">
+        <div class="tag">Ethereum Mainnet / ERC-20 reference contract</div>
+        <h3>USDw token contract</h3>
+        <div class="contract">0x10Ec2492C0D2cBa2835B9CD1848FAa396b519Eb0</div>
+        <a class="btn" href="https://etherscan.io/address/0x10Ec2492C0D2cBa2835B9CD1848FAa396b519Eb0#code" target="_blank" rel="noreferrer">View verified contract on Etherscan ↗</a>
+        <div class="statusgrid">
+          <div class="status"><small>Token supply</small><b>1,000,000 USDw · fixed</b></div>
+          <div class="status"><small>Decimals</small><b>6</b></div>
+          <div class="status"><small>Token functions</small><b>Standard ERC-20 transfers and approvals</b></div>
+          <div class="status"><small>Bridge / collateral</small><b>Not operational</b></div>
+        </div>
+        <div class="callout">The current contract does not expose a bridge gateway, source-chain lock verification, authorized minting, burning, collateral accounting, price oracle, liquidation engine or redemption workflow. It does not prove that BTC, BSV or any other source-chain asset has been locked, and it creates no dollar or underlying-asset redemption right.</div>
+      </div>
+    </div></section>
+
+    <section class="section" id="whitepaper"><div class="wrap">
+      <div class="whitepaper"><div><div class="kicker">Technical paper / Draft 0.1</div><h3>USDw Cross-Chain Collateral and Wrapping Framework</h3><p>Architecture, source-chain compatibility, collateral policy, supply accounting, security controls and staged implementation.</p></div><a class="btn primary" href="/docs/USDw_Cross_Chain_Whitepaper_Draft_0.1.pdf" download>Download PDF ↓</a></div>
+      <p class="fine" style="margin-top:16px">The whitepaper describes a proposed design. It is not evidence of live collateral, an operational bridge, an audit, or a redemption guarantee. Supported chains, assets, custody arrangements, verifier thresholds and redemption terms remain subject to specification and review.</p>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="wrap">
+    <div class="footer-inner"><div class="footer-brand"><img src="/assets/usdw-logo.png" alt=""><strong>USDw</strong><span>Cross-Chain Framework</span></div><div><a href="/docs/USDw_Cross_Chain_Whitepaper_Draft_0.1.pdf">Whitepaper</a> &nbsp;·&nbsp; <a href="https://etherscan.io/address/0x10Ec2492C0D2cBa2835B9CD1848FAa396b519Eb0#code" target="_blank" rel="noreferrer">Contract</a></div></div>
+    <p class="disclaimer">USDw is a proposed cross-chain collateral and wrapping framework. The current deployed ERC-20 is a fixed-supply token and does not implement the proposed lock, verification, collateral, issuance or redemption infrastructure. Nothing on this website constitutes a promise of dollar backing, a redemption guarantee, investment advice or an offer to the public. Technical, security, operational and legal reviews are required before any production launch.</p>
+    <p style="margin-top:20px">© 2026 USDw Project. Technical Whitepaper Draft 0.1.</p>
+  </div></footer>
+</body>
+</html>
